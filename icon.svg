@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#00cccc;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="128" height="128" fill="#0c0c0c"/>
+  <!-- Glow effect -->
+  <circle cx="64" cy="64" r="60" fill="url(#glow)"/>
+  <!-- Outer ring -->
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#006666" stroke-width="2"/>
+  <!-- Power symbol segments -->
+  <path d="M64 20 L64 44" stroke="#ff8800" stroke-width="6" stroke-linecap="round"/>
+  <!-- Circle with gap at top -->
+  <path d="M64 108 A44 44 0 1 1 64 20" fill="none" stroke="#00cccc" stroke-width="4" stroke-linecap="round" transform="rotate(180 64 64)"/>
+  <!-- Inner segments - radiation style -->
+  <g fill="#00cccc" opacity="0.6">
+    <path d="M64 64 L44 34 A35 35 0 0 1 84 34 Z"/>
+    <path d="M64 64 L94 74 A35 35 0 0 1 74 104 Z"/>
+    <path d="M64 64 L34 74 A35 35 0 0 1 54 104 Z" transform="rotate(240 64 64)"/>
+  </g>
+  <!-- Center dot -->
+  <circle cx="64" cy="64" r="8" fill="#ff8800"/>
+  <circle cx="64" cy="64" r="4" fill="#0c0c0c"/>
+</svg>

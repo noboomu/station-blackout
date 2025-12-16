@@ -1,0 +1,84 @@
+{
+	"name": "station-blackout",
+	"displayName": "Station Blackout",
+	"description": "Cyan-based dark theme with multiple alert-level variants. Industrial aesthetic inspired by nuclear control rooms.",
+	"version": "1.0.0",
+	"publisher": "noboomu",
+	"author": {
+		"name": "Claude (Anthropic)",
+		"url": "https://github.com/noboomu"
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/noboomu/station-blackout"
+	},
+	"bugs": {
+		"url": "https://github.com/noboomu/station-blackout/issues"
+	},
+	"homepage": "https://github.com/noboomu/station-blackout#readme",
+	"categories": ["Themes"],
+	"keywords": [
+		"theme",
+		"dark",
+		"cyan",
+		"industrial",
+		"nuclear",
+		"reactor",
+		"color-theme",
+		"sbo",
+		"station-blackout"
+	],
+	"engines": {
+		"vscode": "^1.47.0"
+	},
+	"galleryBanner": {
+		"color": "#0c0c0c",
+		"theme": "dark"
+	},
+	"icon": "icon.png",
+	"contributes": {
+		"themes": [
+			{
+				"label": "Station Blackout",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout.json"
+			},
+			{
+				"label": "Station Blackout Glass",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout-glass.json"
+			},
+			{
+				"label": "Station Blackout - Caution",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout-yellow.json"
+			},
+			{
+				"label": "Station Blackout - Caution Glass",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout-yellow-glass.json"
+			},
+			{
+				"label": "Station Blackout - Nominal",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout-green.json"
+			},
+			{
+				"label": "Station Blackout - Nominal Glass",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout-green-glass.json"
+			},
+			{
+				"label": "Station Blackout - Code Red",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout-code-red.json"
+			},
+			{
+				"label": "Station Blackout - Code Red Glass",
+				"uiTheme": "vs-dark",
+				"path": "./themes/station-blackout-code-red-glass.json"
+			}
+		]
+	}
+}
